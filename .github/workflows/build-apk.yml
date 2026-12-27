@@ -25,12 +25,12 @@ on:
       - '**.md'
   workflow_dispatch:
     inputs:
-      appName:
+      appName:CraftSlope
         description: 'App name (empty = app.json)'
         required: false
         default: ''
         type: string
-      appId:
+      appId:com.craftslope.game
         description: 'Package id, e.g. com.me.shop (empty = app.json)'
         required: false
         default: ''
@@ -40,12 +40,12 @@ on:
         required: false
         default: ''
         type: string
-      versionName:
+      versionName:1.0.0
         description: 'Version shown to users, e.g. 1.0.0 (empty = app.json)'
         required: false
         default: ''
         type: string
-      versionCode:
+      versionCode:1
         description: 'Whole number, must grow every release (empty = app.json)'
         required: false
         default: ''
